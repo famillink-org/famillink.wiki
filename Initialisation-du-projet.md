@@ -1,20 +1,27 @@
-# Pour l'API :
+## Pour l'API :
 
-## Installation du client :
+1 - Installation du client :
 `npm i -g @nestjs/cli`
 
-## Installation de pnpm :
+2 - Installation de pnpm :
 `curl -fsSL https://get.pnpm.io/install.sh | sh -`
 `source /home/nicolas/.bashrc`
 
-## Création du projet :
+3 - Création du projet :
 `nest new famillink-api`
 
-## Tests :
+4 - Tests :
 `cd famillink-api/`
 `pnpm run start`
 
-# Pour le front :
+5 - Initialisation git :
+`git remote add origin git@github.com:famillink-org/famillink-api.git`
+`git branch -M main`
+`git add .`
+`git commit -am 'Chore: first commit after project creation'`
+`git push -u origin main`
+
+## Pour le front :
 
 ## Installation du client :
 `pnpm install -g @angular/cli`
