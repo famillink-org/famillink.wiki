@@ -23,14 +23,21 @@
 
 ## Pour le front :
 
-## Installation du client :
+1 - Installation du client :
 `pnpm install -g @angular/cli`
 `source /home/nicolas/.bashrc`
 `cd ..`
 
-## Création du projet
+2 - Création du projet
 `ng new famillink-app --package-manager=pnpm`
 
-## Tests :
+3 - Tests :
 `cd famillink-app/`
 `pnpm run start` 
+
+4 - Initialisation git :
+`git remote add origin git@github.com:famillink-org/famillink-app.git`
+`git branch -M main`
+`git add .`
+`git commit -am 'Chore: first commit after project creation'`
+`git push -u origin main`
